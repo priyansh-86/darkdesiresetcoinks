@@ -1,0 +1,25 @@
+{
+  "name": "Setco Inks Cloud Label Studio",
+  "short_name": "Setco Labeler",
+  "description": "Industrial Thermal Label Scanner & Cloud Print Studio for Setco Inks (TSC TTP-244 Pro)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F4F1EA",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
